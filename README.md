@@ -1,5 +1,5 @@
 <!-- ## Hello World, I am Maulana 👋 -->
-![halo](img/github-header-banner.png)
+![halo](github-header-banner.png)
 
 
 ##### Tech Stacks
