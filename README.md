@@ -1,4 +1,12 @@
-## Hi there 👋
+<!-- ## Hello World, I am Maulana 👋 -->
+![halo](img/github-header-banner.png)
+
+
+##### Tech Stacks
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,php,tailwindcss,bootstrap,express,mongo,mysql&theme=light)](https://skillicons.dev)
+
+##### My Github Stats
+![Maulana's GitHub stats](https://github-readme-stats.vercel.app/api?username=Maulana0906&show_icons=true&theme=dark)
 
 <!--
 **Maulana0906/Maulana0906** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
